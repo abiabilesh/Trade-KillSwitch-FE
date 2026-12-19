@@ -1,0 +1,17 @@
+# Trade Kill Switch website
+
+This repository holds the website. Product decisions and software workflows live in the Trade-KillSwitch-Workflows repo, not in this code. Before any other work, read that repo: `AGENTS.md`, `product/PRODUCT.md`, `process/HOW-WE-WORK.md`, and the matching file in `workflows/`.
+
+If Trade-KillSwitch-Workflows is missing, stop. Agents in this project do not work until that repo is present and those files can be read.
+
+The website comes first. The website shows state and collects choices. Rule decisions, cancels, and closes belong on the server.
+
+Prove the loop on a practice or mock account before live money, because a live close moves a real position.
+
+Work is done only when `scripts/check.sh` passes and the evidence was shown. There is no runnable app yet, so do not claim a trader-facing slice is finished.
+
+Wait for a founder before a commit, push, deploy, live broker order, or charge. Those cannot be undone from this chat.
+
+Do not read secrets, including `.env` files. A key in the chat cannot be taken back.
+
+If the repository surprises you, tell a founder.

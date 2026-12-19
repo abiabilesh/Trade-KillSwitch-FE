@@ -1,0 +1,22 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out Trade-KillSwitch-Workflows
+        uses: actions/checkout@v4
+        with:
+          repository: abiabilesh/Trade-KillSwitch-Workflows
+          path: .tks-workflows
+          token: ${{ secrets.WORKFLOWS_READ_TOKEN || github.token }}
+      - name: Run scripts/check.sh
+        env:
+          TKS_WORKFLOWS: ${{ github.workspace }}/.tks-workflows
+        run: bash scripts/check.sh

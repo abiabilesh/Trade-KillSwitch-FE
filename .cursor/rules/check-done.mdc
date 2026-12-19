@@ -1,0 +1,10 @@
+---
+description: A slice is done only after a check that can fail
+alwaysApply: true
+---
+
+# Check done
+
+Follow `workflows/04-check-done.md` before calling work finished.
+
+Show the actual check output.

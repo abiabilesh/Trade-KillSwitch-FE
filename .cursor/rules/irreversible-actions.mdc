@@ -1,0 +1,10 @@
+---
+description: Founder approval for irreversible Trade Kill Switch actions
+alwaysApply: true
+---
+
+# Irreversible actions
+
+Wait for a founder to ask before committing, pushing, deploying, sending a live broker order, charging a card, or deleting uncommitted work.
+
+Do not read, print, or paste secrets.
