@@ -8,10 +8,14 @@ The website comes first. The website shows state and collects choices. Rule deci
 
 Prove the loop on a founder’s Webull paper account. If paper cannot show cancel and close, use a small live account that belongs to that founder. Ask Webull for Connect only after those founder checks work. A live close moves a real position.
 
-Work is done only when `scripts/check.sh` passes and the evidence was shown. There is no runnable app yet, so do not claim a trader-facing slice is finished.
+Work is done only when `scripts/check.sh` passes, locked checks of finished slices still pass, and the evidence was shown. There is no runnable app yet, so do not claim a trader-facing slice is finished.
+
+If a locked check fails, fix the product. Do not edit the check so the current work can pass.
 
 Wait for a founder before a commit, push, deploy, live broker order, or charge. Those cannot be undone from this chat.
 
 Do not read secrets, including `.env` files. A key in the chat cannot be taken back.
+
+Read `product/PRODUCT.md` and the one workflow this step needs. Do not paste full transcripts or previous chats.
 
 If the repository surprises you, tell a founder.
