@@ -12,7 +12,8 @@ for file in \
   workflows/README.md \
   workflows/02-plan-a-slice.md \
   workflows/03-build-a-slice.md \
-  workflows/04-check-done.md
+  workflows/04-check-done.md \
+  workflows/06-check-push.md
 do
   echo "===== $file ====="
   cat "$root/$file"

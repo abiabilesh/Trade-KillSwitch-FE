@@ -21,7 +21,8 @@ is_workflow_repo() {
     [ -f "$root/process/HOW-WE-WORK.md" ] &&
     [ -f "$root/workflows/README.md" ] &&
     [ -f "$root/workflows/02-plan-a-slice.md" ] &&
-    [ -f "$root/workflows/04-check-done.md" ]
+    [ -f "$root/workflows/04-check-done.md" ] &&
+    [ -f "$root/workflows/06-check-push.md" ]
 }
 
 for candidate in "${candidates[@]}"; do

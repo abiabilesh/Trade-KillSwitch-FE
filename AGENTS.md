@@ -6,7 +6,7 @@ If Trade-KillSwitch-Workflows is missing, stop. Agents in this project do not wo
 
 The website comes first. The website shows state and collects choices. Rule decisions, cancels, and closes belong on the server.
 
-Prove the loop on a practice or mock account before live money, because a live close moves a real position.
+Prove the loop on a founder’s Webull paper account. If paper cannot show cancel and close, use a small live account that belongs to that founder. Ask Webull for Connect only after those founder checks work. A live close moves a real position.
 
 Work is done only when `scripts/check.sh` passes and the evidence was shown. There is no runnable app yet, so do not claim a trader-facing slice is finished.
 
