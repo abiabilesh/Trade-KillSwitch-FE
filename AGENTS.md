@@ -4,7 +4,7 @@ This repository holds the website. Product decisions and software workflows live
 
 If Trade-KillSwitch-Workflows is missing, stop. Agents in this project do not work until that repo is present and those files can be read.
 
-The website comes first. The website shows state and collects choices. Rule decisions, cancels, and closes belong on the server.
+The website comes first. The website shows state and collects choices. Rule decisions, cancels, and closes belong on the server. After a trader arms a session, watching continues even if the website is closed.
 
 Prove the loop on a founder’s Webull paper account. If paper cannot show cancel and close, use a small live account that belongs to that founder. Ask Webull for Connect only after those founder checks work. A live close moves a real position.
 
