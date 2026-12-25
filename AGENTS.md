@@ -18,4 +18,6 @@ Do not read secrets, including `.env` files. A key in the chat cannot be taken b
 
 Read `product/PRODUCT.md` and the one workflow this step needs. Do not paste full transcripts or previous chats.
 
+Skills in `.cursor/skills` and `.claude/skills` point at the matching skills in Trade-KillSwitch-Workflows. Follow those workflow skills. Keep this repo's `verify` skill for website checks.
+
 If the repository surprises you, tell a founder.
