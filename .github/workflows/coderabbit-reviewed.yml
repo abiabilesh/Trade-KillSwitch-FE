@@ -1,0 +1,30 @@
+name: coderabbit-reviewed
+
+# GitHub lets a skipped or rate-limited CodeRabbit review pass a required check.
+# This marks a commit `coderabbit-reviewed` only when CodeRabbit finished reviewing
+# that commit. The ruleset for main requires that mark, so a commit without it
+# cannot merge. A new push is a new commit and needs a new review.
+on:
+  check_run:
+    types: [completed]
+
+permissions:
+  statuses: write
+
+jobs:
+  record-review:
+    if: >-
+      github.event.check_run.name == 'CodeRabbit' &&
+      github.event.check_run.app.slug == 'coderabbitai' &&
+      github.event.check_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark the reviewed commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEWED_SHA: ${{ github.event.check_run.head_sha }}
+        run: >-
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$REVIEWED_SHA"
+          -f state=success
+          -f context=coderabbit-reviewed
+          -f description="CodeRabbit finished reviewing this commit"
