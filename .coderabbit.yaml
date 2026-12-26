@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# CodeRabbit comments on pull requests. It never approves or blocks one: a founder decides.
+language: en-US
+reviews:
+  profile: chill
+  # Keep the summary in CodeRabbit's own comment, so our Task and Changes text stays as written.
+  high_level_summary_in_walkthrough: true
+  in_progress_fortune: false
+  auto_review:
+    enabled: true
+    drafts: false
+  auto_approvals:
+    enabled: false
+  finishing_touches:
+    # Checks are accepted by a founder, not generated.
+    unit_tests:
+      enabled: false
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    # AGENTS.md, CLAUDE.md, and REVIEW.md in this repo are read by default.
+    filePatterns:
+      - files: "abiabilesh/Trade-KillSwitch-Workflows:REVIEW.md"
+        applyTo: "**"
